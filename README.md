@@ -86,3 +86,6 @@ When deploying the frontend, set `VITE_API_URL` to the backend URL ending in `/a
 - **3D without a library.** Each point of the globe is rotated with sine and cosine, then scaled by its distance from the camera (perspective projection) before being drawn on a 2D canvas.
 - **Only the dashboard can change content.** Reading is public; every create, update and delete route checks a signed JWT.
 - **The contact form is protected.** Input is validated on the server, a hidden field catches simple bots, and each visitor can send only a few messages per hour.
+
+
+Built by Armish Noor, MERN Stack Developer.
