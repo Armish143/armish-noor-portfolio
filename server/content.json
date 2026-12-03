@@ -1,0 +1,232 @@
+{
+  "profile": {
+    "name": "Armish Noor",
+    "title": "MERN Stack Developer",
+    "roles": [
+      "MERN Stack Developer",
+      "React Developer",
+      "Node.js Developer",
+      "Full-Stack Developer"
+    ],
+    "tagline": "I build full-stack web apps with React, Node.js, Express and MongoDB, from the database to the last button.",
+    "about": "I'm a MERN Stack Developer from Gujranwala, Pakistan, with a BSIT from the University of the Punjab (2022-2026).\n\nI enjoy taking an idea all the way: designing the data, writing the REST API, securing it with JWT authentication and building a responsive React frontend on top. My projects include an e-commerce store with an admin dashboard and a hotel booking system built as my final year project.\n\nI completed a MERN stack internship at NetZonix IT Services and a 20-week MERN course at NexusBerry. I'm now looking for a remote or UAE-based Full Stack Developer role where I can ship real features and keep learning from a strong team.",
+    "location": "Gujranwala, Pakistan",
+    "availability": "Open to remote and UAE roles",
+    "email": "aarn69870@gmail.com",
+    "github": "https://github.com/Armish143",
+    "linkedin": "https://www.linkedin.com/in/armish-noor",
+    "resumeUrl": "",
+    "photo": "/profile.jpg",
+    "accent": "#c9a35d",
+    "stats": [
+      {
+        "value": "3",
+        "label": "Projects built"
+      },
+      {
+        "value": "7",
+        "label": "Certificates"
+      },
+      {
+        "value": "2026",
+        "label": "BSIT graduate"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "Mughal Mahal Hotel Booking System (Final Year Project)",
+      "description": "A hotel website with online booking for rooms, dining, banquet halls and conference rooms, food orders, email OTP signup, a help chatbot and an admin panel with bookings, orders and revenue. Final year project, built in a team of 3 students.",
+      "role": "My part (team leader): frontend design and responsive UI, part of the admin dashboard, and email OTP verification.",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Nodemailer"
+      ],
+      "image": "",
+      "github": "https://github.com/Armish143/hotel-management",
+      "live": "",
+      "featured": true,
+      "order": 1
+    },
+    {
+      "title": "ClothGap E-commerce",
+      "description": "A clothing store with a customer storefront and an admin dashboard. Shoppers can search and filter products, add them to a cart, apply coupon codes and check out. Admins manage products, orders, customers, coupons and reviews, and see sales charts.",
+      "role": "Prices and totals are calculated on the server, stock is protected against overselling, and every admin route is checked with JWT.",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Recharts"
+      ],
+      "image": "",
+      "github": "https://github.com/Armish143/clothgap-ecommerce",
+      "live": "",
+      "featured": true,
+      "order": 2
+    },
+    {
+      "title": "QuizifyAI",
+      "description": "An online quiz app that loads multiple-choice questions from the Open Trivia DB API, tracks the score and shows the result at the end.",
+      "role": "Built the whole app: loading questions from the API, scoring and the result screen.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "REST API"
+      ],
+      "image": "",
+      "github": "https://github.com/Armish143/QuizifyAI",
+      "live": "https://armish143.github.io/QuizifyAI/",
+      "featured": false,
+      "order": 3
+    }
+  ],
+  "skills": [
+    {
+      "name": "React",
+      "group": "Frontend",
+      "order": 1
+    },
+    {
+      "name": "JavaScript",
+      "group": "Frontend",
+      "order": 2
+    },
+    {
+      "name": "HTML",
+      "group": "Frontend",
+      "order": 3
+    },
+    {
+      "name": "CSS",
+      "group": "Frontend",
+      "order": 4
+    },
+    {
+      "name": "Node.js",
+      "group": "Backend",
+      "order": 5
+    },
+    {
+      "name": "Express",
+      "group": "Backend",
+      "order": 6
+    },
+    {
+      "name": "REST APIs",
+      "group": "Backend",
+      "order": 7
+    },
+    {
+      "name": "JWT Authentication",
+      "group": "Backend",
+      "order": 8
+    },
+    {
+      "name": "MongoDB",
+      "group": "Database",
+      "order": 9
+    },
+    {
+      "name": "Mongoose",
+      "group": "Database",
+      "order": 10
+    },
+    {
+      "name": "Git",
+      "group": "Tools",
+      "order": 11
+    },
+    {
+      "name": "GitHub",
+      "group": "Tools",
+      "order": 12
+    }
+  ],
+  "experience": [
+    {
+      "role": "MERN Stack Intern",
+      "company": "NetZonix IT Services",
+      "location": "Gujranwala, Pakistan",
+      "start": "Feb 2026",
+      "end": "Mar 2026",
+      "description": "Worked with the team on MERN stack projects (MongoDB, Express.js, React.js, Node.js), contributing to coding, testing and debugging of frontend and backend features.",
+      "order": 1
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS Information Technology (BSIT)",
+      "school": "University of the Punjab, Lahore",
+      "start": "2022",
+      "end": "2026",
+      "description": "Final year project: Mughal Mahal hotel management and booking system.",
+      "order": 1
+    },
+    {
+      "degree": "FSc Pre-Medical",
+      "school": "Punjab Group of Colleges",
+      "start": "2020",
+      "end": "2022",
+      "description": "",
+      "order": 2
+    }
+  ],
+  "certifications": [
+    {
+      "name": "MERN Stack: The Complete Full-Stack Web Development Course",
+      "issuer": "NexusBerry",
+      "date": "Jul 2026",
+      "url": "",
+      "order": 1
+    },
+    {
+      "name": "Web Development (Frontend), 4-month program",
+      "issuer": "Bano Qabil",
+      "date": "Apr 2026",
+      "url": "",
+      "order": 2
+    },
+    {
+      "name": "Web Development (Backend), 4-month program",
+      "issuer": "Bano Qabil",
+      "date": "Apr 2026",
+      "url": "",
+      "order": 3
+    },
+    {
+      "name": "SEO (Search Engine Optimization)",
+      "issuer": "DigiSkills.pk",
+      "date": "Dec 2025",
+      "url": "",
+      "order": 4
+    },
+    {
+      "name": "E-Commerce Management",
+      "issuer": "DigiSkills.pk",
+      "date": "Dec 2025",
+      "url": "",
+      "order": 5
+    },
+    {
+      "name": "WordPress",
+      "issuer": "DigiSkills.pk",
+      "date": "Oct 2024",
+      "url": "",
+      "order": 6
+    },
+    {
+      "name": "Freelancing",
+      "issuer": "DigiSkills.pk",
+      "date": "Oct 2024",
+      "url": "",
+      "order": 7
+    }
+  ]
+}

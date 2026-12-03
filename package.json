@@ -1,0 +1,13 @@
+{
+  "name": "armish-portfolio",
+  "private": true,
+  "description": "Armish Noor - full-stack 3D portfolio with a dashboard (MERN)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "seed:fresh": "npm run seed:fresh --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  }
+}
